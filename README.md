@@ -1,0 +1,2 @@
+# QuickTrans-for-ReadEra
+
